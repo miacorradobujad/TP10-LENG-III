@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro del Aventurero</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="iniciar()">
+
+    <div class="contenedor">
+        <h1>Registro del Aventurero</h1>
+        <p class="subtitulo">La Gran Alianza de Aventureros</p>
+
+        <div id="pregunta1" class="pregunta">
+            <label>1. ¿Cuál es el nombre de tu personaje?</label>
+            <input type="text" id="nombre">
+            <p id="error1" class="error"></p>
+        </div>
+        <div id="pregunta2" class="pregunta">
+            <label>2. ¿Cuál es tu raza?</label>
+            <select id="raza">
+                <option value="">Seleccionar</option>
+                <option value="Humano">Humano</option>
+                <option value="Elfo">Elfo</option>
+                <option value="Enano">Enano</option>
+                <option value="Orco">Orco</option>
+            </select>
+            <p id="error2" class="error"></p>
+        </div>
+        <div id="pregunta3" class="pregunta">
+            <label>3. ¿Cuál es tu clase?</label>
+            <select id="clase">
+                <option value="">Seleccionar</option>
+                <option value="Guerrero">Guerrero</option>
+                <option value="Mago">Mago</option>
+                <option value="Arquero">Arquero</option>
+                <option value="Sanador">Sanador</option>
+            </select>
+            <p id="error3" class="error"></p>
+        </div>
+        <div id="pregunta4" class="pregunta">
+            <label>4. ¿Cuál es el nombre de tu reino de origen?</label>
+            <input type="text" id="reino">
+            <p id="error4" class="error"></p>
+        </div>
+        <div id="pregunta5" class="pregunta">
+            <label>5. ¿Cuál es el nombre de tu arma principal?</label>
+            <input type="text" id="arma">
+            <p id="error5" class="error"></p>
+        </div>
+        <div id="pregunta6" class="pregunta">
+            <label>6. ¿Cuál es tu número de registro de aventurero?</label>
+            <input type="text" id="registro">
+            <p id="error6" class="error"></p>
+        </div>
+        <div id="pregunta7" class="pregunta">
+            <label>7. ¿Cuántos puntos de vida tenés?</label>
+            <input type="text" id="vida">
+            <p id="error7" class="error"></p>
+        </div>
+        <div id="pregunta8" class="pregunta">
+            <label>8. ¿Cuántas batallas ganaste?</label>
+            <input type="text" id="batallas">
+            <p id="error8" class="error"></p>
+        </div>
+        <div id="pregunta9" class="pregunta">
+            <label>9. ¿Cuándo nació tu personaje?</label>
+            <input type="date" id="nacimiento">
+            <p id="error9" class="error"></p>
+        </div>
+        <div id="pregunta10" class="pregunta">
+            <label>10. ¿Cuándo comenzaste tu aventura?</label>
+            <input type="date" id="aventura">
+            <p id="error10" class="error"></p>
+        </div>
+        <div id="botones">
+            <button onclick="retroceder()" id="btnRetroceder" class="btn btn-secondary">
+                Retroceder
+            </button>
+            <button onclick="siguiente()" id="btnSiguiente" class="btn btn-primary">
+                Siguiente
+            </button>
+            <button onclick="reiniciar()" class="btn btn-danger">
+                Reiniciar
+            </button>
+        </div>
+
+        <div id="final"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
